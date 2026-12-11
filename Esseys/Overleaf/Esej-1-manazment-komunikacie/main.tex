@@ -1,0 +1,78 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,main=slovak]{babel}
+\usepackage{tgtermes}
+\usepackage[nopatch=item]{microtype}
+\usepackage[margin=27mm,headheight=15pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{csquotes}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\Autori}{Nikolas Knapík \quad Adam Svitek}
+
+\setstretch{1.35}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0.28em}
+\emergencystretch=2em
+\clubpenalty=10000
+\widowpenalty=10000
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection.}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.2em}{0.5em}
+\titlespacing*{\subsection}{0pt}{0.9em}{0.3em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textsc{Manažment v tvorbe softvéru}}
+\fancyhead[R]{\small Esej 1}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\urlstyle{same}
+\hypersetup{pdftitle={Kedy kancelária projektového manažmentu zlepšuje komunikáciu v softvérovom projekte?},pdfauthor={Nikolas Knapík, Adam Svitek},pdflang={sk-SK}}
+
+\begin{document}
+\begin{center}
+{\small ODBORNÁ ESEJ\par}
+\vspace{0.5em}
+{\LARGE\bfseries Kedy kancelária projektového manažmentu zlepšuje komunikáciu v softvérovom projekte?\par}
+\vspace{0.65em}
+{\Autori\par}
+{\small Tím 5 · streda 13:00–14:00\par}
+{\small Akademický rok 2026/2027\par}
+\end{center}
+\vspace{0.2em}
+
+\section{Úvod}
+
+Tri softvérové projekty majú v rovnakom týždni odovzdať novú verziu a všetky potrebujú toho istého bezpečnostného testera. Každý vedúci si svoj termín naplánoval samostatne a až pri príprave na vydanie zistí, že tester nemôže pokryť všetky tri projekty. V našom modelovom príklade malo každé oddelenie vlastný plán, ale nikto nemal včas prehľad o spoločnej kapacite. Kancelária projektového manažmentu (Project Management Office, PMO) by mohla tento konflikt odhaliť. Ďalší týždenný report by však sám osebe termíny nevyriešil. Podľa nás má PMO najväčší prínos vtedy, keď zjednotí informácie potrebné na rozhodovanie medzi projektmi a je jasné, kto podľa nich koná.
+
+\section{Komunikácia v softvérovom projekte}
+
+V softvérovom projekte vzniká časť nedorozumení ešte predtým, ako sa začne programovať. Klient napríklad žiada, aby sa zmeny schvaľovali „automaticky“. Vývojár si to môže vysvetliť tak, že systém zmenu schváli bez zásahu človeka, kým klient očakáva automatické odoslanie žiadosti schvaľovateľovi. Potvrdenie prijatia správy túto nezhodu neodhalí. Pomôže, keď si klient a tím prejdú konkrétny prípad a dohodnú sa, v ktorom okamihu systém zmenu vykoná. V prieskume NaPiRE patrili nedostatky v komunikácii medzi tímom a zákazníkom k často uvádzaným problémom požiadavkového inžinierstva (Méndez Fernández a kol., 2017). Prieskum zachytáva skúsenosti respondentov. V konkrétnom projekte preto treba zistiť, pri ktorých odovzdaniach informácia stráca význam a čo sa tým zdrží.
+
+V šiestom vydaní PMBOK Guide sa manažment komunikácie člení na plánovanie, riadenie a monitorovanie (PMI, 2017). Pri plánovaní zisťujeme, kto potrebuje akú informáciu, kedy ju potrebuje a kto ju dodá. Pri riadení sa informácia spracuje a dostane k ľuďom. Pri monitorovaní overujeme, či ju dostali včas a vedeli podľa nej konať. V našom príklade by vedúci projektu zapísal požadovaný termín a rozsah testovania do spoločného kalendára. Ak sa požiadavky prekrývajú, PMO upozorní vedúcich projektov a pripraví podklady pre vedenie. Po rozhodnutí vedúci potvrdia nový termín a upravia svoje plány. Tester následne overí, či rezervovaný čas zodpovedá rozsahu testov. Tak sa môže ozvať ešte predtým, ako vedenie oznámi nový dátum klientovi. Ak sa o konfliktoch aj tak dozvedajú až pred vydaním, treba zistiť, či zápisy prichádzajú neskoro alebo sa na upozornenia nereaguje, a podľa toho upraviť plán komunikácie.
+
+Pri výbere kanála záleží na tom, čo má príjemca urobiť. Na objasnenie požiadavky sa hodí rozhovor s ukážkou. Informáciu o potvrdenej zmene termínu je vhodné poslať priamo dotknutým ľuďom a zároveň ju zaznamenať do kalendára, kde sa dá neskôr dohľadať. Podobne potrebuje spätnú väzbu aj vývojár pri odovzdaní funkcie testerovi. Ak tester dostane iba odkaz na zostavenie, nemusí vedieť, ktoré správanie sa zmenilo a čo má overiť. Krátky popis zmeny s príkladom a potvrdením očakávaného výsledku predchádza tomu, aby sa nejasnosť zmenila na chybu. Pri odovzdaní informácie vedeniu je zase dôležité vysvetliť dopad. Oznam o posunutí bezpečnostných testov má pomenovať ohrozené vydanie, možné rozhodnutia aj termín, dokedy ich treba urobiť.
+
+\section{Úloha PMO}
+
+PMO môže tento spôsob komunikácie podporovať naprieč projektmi. V prieskume Hobbsa a Aubryovej (2007) patrilo reportovanie stavu projektov vedeniu medzi najvýraznejšie funkcie skúmaných kancelárií. Spoločný formát je užitočný napríklad vtedy, keď rôzne projekty používajú rovnaké označenie stavu, ale každý ho chápe inak. Ak projekt vykazuje zelený stav aj pri nevyriešenom konflikte kapacít, vedenie nemá dôvod zasiahnuť. Podľa nás má preto spoločný report uvádzať aspoň dopad prekážky, osobu zodpovednú za ďalší krok a termín rozhodnutia. Detailný technický opis môže zostať v projektovom nástroji, pokiaľ je dohľadateľný. Keď sa report vyžaduje vo viacerých systémoch a neprichádza po ňom žiadne rozhodnutie, rastie čas na jeho prípravu a tímy majú menšiu motiváciu udržiavať údaje aktuálne.
+
+PMBOK Guide rozlišuje podporné, riadiace a direktívne PMO podľa miery kontroly (PMI, 2017). Podporné PMO ponúka šablóny a odporúčania. V modelovej firme by mohlo pripraviť spoločný kalendár, pri dobrovoľnom používaní však môže v kalendári chýbať práve projekt, ktorý testera potrebuje. Riadiace PMO môže vyžadovať evidenciu kapacít a pravidlo eskalácie, pričom vedenie rozhodne, ktoré vydanie má prednosť. Direktívne PMO priamo riadi projekty. To môže dávať zmysel, ak vedenie potrebuje jednotne riadiť celé portfólio, no v našom prípade by taká právomoc zasiahla aj rozhodnutia, ktoré vedúci projektov zvládajú sami. Pre opakované konflikty o testera by sme preto zvolili riadiaci prístup v oblasti zdieľaných kapacít. Pri ojedinelom konflikte a dobrej dohode medzi vedúcimi môže stačiť spoločný kalendár spravovaný priamo tímami.
+
+\section{Záver}
+
+Účinnosť dohody by sme overili na ďalších vydaniach. Sledovali by sme čas od zistenia konfliktu po rozhodnutie, počet konfliktov odhalených až tesne pred testovaním a čas, ktorý týmy venujú udržiavaniu dát. Po zavedení kalendára môže počet zaznamenaných konfliktov najprv stúpnuť, pretože ich organizácia prvýkrát vidí. Lepším signálom je, ak sa o nich rozhoduje s väčším predstihom a tímy majú čas upraviť vydania. Kalendár zároveň nevytvorí ďalšiu testovaciu kapacitu. Ak sa konflikty riešia včas, no vydania napriek tomu pravidelne meškajú, vedenie už má podklad na zmenu priorít alebo kapacity. V tom spočíva prínos PMO v našom príklade. Prepája informáciu z projektu s rozhodnutím na úrovni organizácie a umožňuje overiť, či sa rozhodnutie premietlo do práce tímov.
+
+\section*{Literatúra}
+{\raggedright
+\noindent\hangindent=1.3em\hangafter=1 Hobbs, B. a Aubry, M. (2007). A multi-phase research program investigating project management offices (PMOs): The results of phase 1. \emph{Project Management Journal, 38}(1), 74–86. \url{https://doi.org/10.1177/875697280703800108}
+
+\noindent\hangindent=1.3em\hangafter=1 Méndez Fernández, D. a kol. (2017). Naming the pain in requirements engineering: Contemporary problems, causes, and effects in practice. \emph{Empirical Software Engineering, 22}(5), 2298–2338. \url{https://doi.org/10.1007/s10664-016-9451-7}
+
+\noindent\hangindent=1.3em\hangafter=1 Project Management Institute. (2017). \emph{A Guide to the Project Management Body of Knowledge (PMBOK Guide)}. 6. vydanie. Časť 2.4.4.3 a kapitola 10.
+\par}
+\end{document}
